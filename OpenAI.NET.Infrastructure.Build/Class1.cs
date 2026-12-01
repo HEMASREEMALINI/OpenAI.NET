@@ -1,4 +1,10 @@
-﻿using ADotNet.Clients;
+﻿// ---------------------------------------------------------------
+// Copyright (c) 2026 Hemasree Malini Yarlagadda
+// Licensed under the MIT License.
+// See LICENSE in the project root for license information.
+// ---------------------------------------------------------------
+
+using ADotNet.Clients;
 using ADotNet.Models.Pipelines.GithubPipelines.DotNets;
 using ADotNet.Models.Pipelines.GithubPipelines.DotNets.Tasks;
 using ADotNet.Models.Pipelines.GithubPipelines.DotNets.Tasks.SetupDotNetTaskV5s;
