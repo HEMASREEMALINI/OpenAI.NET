@@ -10,6 +10,7 @@
     <Folder Include="Models\" />
     <Folder Include="Brokers\" />
     <Folder Include="Clients\" />
+    <Folder Include="OpenAI.NET.Infrastructure.Build\Properties\" />
     <Folder Include="Properties\" />
     <Folder Include="Services\" />
   </ItemGroup>

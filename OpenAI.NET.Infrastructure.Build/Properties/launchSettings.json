@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "OpenAI.NET.Infrastructure.Build": {
+      "commandName": "Project",
+      "workingDirectory": "$(MSBuildProjectDirectory)"
+    }
+  }
+}
