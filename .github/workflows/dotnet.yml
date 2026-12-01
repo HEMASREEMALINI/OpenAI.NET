@@ -12,12 +12,11 @@ jobs:
     runs-on: windows-latest
     steps:
     - name: Pulling code
-      uses: actions/checkout@v2
+      uses: actions/checkout@v5
     - name: Installing .NET
-      uses: actions/setup-dotnet@v1
+      uses: actions/setup-dotnet@v5
       with:
         dotnet-version: 9.0.x
-        include-prerelease: false
     - name: Restore dependencies
       run: dotnet restore OpenAI.NET/OpenAI.NET.sln
     - name: Building solution
