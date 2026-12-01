@@ -1,7 +1,7 @@
 ﻿using ADotNet.Clients;
 using ADotNet.Models.Pipelines.GithubPipelines.DotNets;
 using ADotNet.Models.Pipelines.GithubPipelines.DotNets.Tasks;
-using ADotNet.Models.Pipelines.GithubPipelines.DotNets.Tasks.SetupDotNetTaskV1s;
+using ADotNet.Models.Pipelines.GithubPipelines.DotNets.Tasks.SetupDotNetTaskV5s;
 using System.Runtime.CompilerServices;
 
 Console.WriteLine("Hello, World!");
@@ -30,13 +30,13 @@ var githubPipeline = new GithubPipeline
                 RunsOn = "windows-latest",
                 Steps = new List<GithubTask>
                 {
-                    new CheckoutTaskV2 {
+                    new CheckoutTaskV5 {
                         Name = "Pulling code",
                     },
-                    new SetupDotNetTaskV1
+                    new SetupDotNetTaskV5
                     {
                         Name = "Installing .NET",
-                        TargetDotNetVersion= new TargetDotNetVersion{
+                        With= new TargetDotNetVersionV5{
                             DotNetVersion="9.0.x"
                         }
                     },
