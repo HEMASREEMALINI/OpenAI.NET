@@ -42,16 +42,18 @@ var githubPipeline = new GithubPipeline
                     },
                     new RestoreTask
                     {
-                        Name = "Restore dependencies"
+                        Name = "Restore dependencies",
+                        Run = "dotnet restore OpenAI.NET/OpenAI.NET.sln"
                     },
                     new DotNetBuildTask
                     {
-                        Name = "Building solution"
+                        Name = "Building solution",
+                        Run = "dotnet build OpenAI.NET/OpenAI.NET.sln --no-restore"
                     },
                     new TestTask
                     {
                         Name = "Run tests",
-                        Run = "dotnet test --no-build --verbosity normal"
+                        Run = "dotnet test OpenAI.NET/OpenAI.NET.sln --no-build --verbosity normal"
                     }
                 }
             }
