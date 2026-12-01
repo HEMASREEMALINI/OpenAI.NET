@@ -19,8 +19,8 @@ jobs:
         dotnet-version: 9.0.x
         include-prerelease: false
     - name: Restore dependencies
-      run: dotnet restore
+      run: dotnet restore OpenAI.NET/OpenAI.NET.sln
     - name: Building solution
-      run: dotnet build --no-restore
+      run: dotnet build OpenAI.NET/OpenAI.NET.sln --no-restore
     - name: Run tests
-      run: dotnet test --no-build --verbosity normal
+      run: dotnet test OpenAI.NET/OpenAI.NET.sln --no-build --verbosity normal
